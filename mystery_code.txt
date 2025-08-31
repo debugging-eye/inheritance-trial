@@ -1,0 +1,73 @@
+// 调试之眼传承试炼 - 神秘代码
+// 创建时间：2004年千年虫危机后
+// 最后修改：2024年四派争霸前夕
+
+#include <stdio.h>
+#include <stdlib.h>
+
+// 四大流派的智慧融合
+// Orthodox: 理论基础    Alliance: 实战经验    
+// Rogue: 开源精神      Cyber: AI协作
+
+int orthodox_foundation() {
+    // 基础不牢，地动山摇？
+    int wisdom[4] = {1, 0, 1, 1};
+    return wisdom[4];  // 这里有什么问题？
+}
+
+void alliance_practice() {
+    // 实战出真知
+    printf("实用主义万岁！\n");
+    // 但是为什么在某些环境下会crash？
+}
+
+char* rogue_opensource() {
+    // 开源精神
+    char secret[] = "调试之眼真正的秘密在于协作";
+    return secret;  // 返回局部变量？
+}
+
+void cyber_ai_assist() {
+    // AI时代的修炼
+    // TODO: 让AI来找bug，但你能理解AI的答案吗？
+    while(1) {
+        printf("AI正在分析...\n");
+        // 这里会发生什么？
+    }
+}
+
+int main() {
+    printf("=== 调试之眼传承试炼 ===\n");
+    
+    // 第一关：名门正派
+    int result1 = orthodox_foundation();
+    printf("名门正派结果: %d\n", result1);
+    
+    // 第二关：散修联盟
+    alliance_practice();
+    
+    // 第三关：邪修
+    char* message = rogue_opensource();
+    printf("邪修消息: %s\n", message);
+    
+    // 第四关：赛博修仙
+    // cyber_ai_assist();  // 注释掉了，为什么？
+    
+    printf("试炼完成...\n");
+    return 0;
+}
+
+/*
+隐藏信息：
+
+第一层：找出所有明显的bug
+第二层：理解为什么这些bug会存在
+第三层：思考四派如何协作修复
+第四层：发现隐藏在注释中的真正秘密
+
+真正的调试之眼继承者会发现：
+最大的bug不在代码里，而在人心中的偏见和隔阂。
+只有四派团结协作，才能应对即将到来的真正危机。
+
+-- 林逸风 留于编程修仙界历法2024年
+*/
